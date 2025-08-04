@@ -1,0 +1,53 @@
+# .NET
+bin/
+obj/
+*.user
+*.userosscache
+*.suo
+*.userprefs
+
+# Visual Studio
+.vs/
+*.vcxproj.*.user
+*.dbmdl
+*.jfm
+
+# MSBuild
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+# NuGet Symbol Packages
+*.snupkg
+# The packages folder can be ignored because of Package Restore
+**/[Pp]ackages/*
+# except build/, which is used as an MSBuild target.
+!**/[Pp]ackages/build/
+# Uncomment if necessary however generally it will be regenerated when needed
+# NuGet v3's project.json files produces more ignorable files
+#*.nuget.props
+#*.nuget.targets
+
+# Visual Studio cache/options directory
+.vs/
+# Uncomment if you have tasks that create the file as a side effect (e.g. Copy if newer/Copy if different)
+#*.nuget.cache
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# Windows Installer files
+*.cab
+*.msi
+*.msix
+*.msixbundle
+*.msu
+
+# Windows shortcuts
+*.lnk
